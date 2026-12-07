@@ -4,7 +4,7 @@
     padding: 0;
     box-sizing: border-box;
 }
- 
+
 /* ---------------------- Cabeçalho ---------------------- */
 header {
     position: fixed;
@@ -43,6 +43,7 @@ header {
     font-size: 1.2rem;
     font-weight: bold;
 }
+
 .header-right a {
   float: left;
   color: white;
@@ -68,12 +69,13 @@ header {
 .header-right {
   float: right;
 }
+
 /* ---------------------- animacao do botao de menu ---------------------- */
 .menu-icon {
 display: inline-block;
 cursor: pointer;
 padding-top: 6px;
-padding-left: 5;
+padding-left: 5px;
 }
 
 .bar1, .bar2, .bar3 {
@@ -107,7 +109,6 @@ transform: translate(0, -9px) rotate(45deg);
 }
 
 .sidenav a {
-  
   padding: 8px 8px 8px 32px;
   text-decoration: none;
   font-size: 25px;
@@ -124,13 +125,15 @@ transform: translate(0, -9px) rotate(45deg);
   background-color: #07366a;
 }
 
-
-
 @media screen and (max-height: 450px) {
   .sidenav {padding-top: 15px;}
   .sidenav a {font-size: 18px;}
 }
 /* ---------------------- Estrutura Geral ---------------------- */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #f0f8ff;
@@ -140,7 +143,6 @@ body {
     line-height: 1.5;
 }
 .container hr {
-    
     margin: 1cm;
     width: 90%;
     height: 1px;
@@ -163,7 +165,7 @@ h2 {
     text-align: center;
 }
 
-/* ---------------------- Rodapé ---------------------- */
+/* ---------------------- Rodape ---------------------- */
 footer {
     background-color: #002244;
     color: #fff;
@@ -171,8 +173,6 @@ footer {
     padding: 15px 0;
     margin-top: 40px;
     border-top: 4px solid #ffcc00;
-    
-
 }
 .cred {
   float: left;
@@ -192,14 +192,18 @@ footer {
 }
 footer .logo-unip {
   height: 15%;
-
 }
 footer .logo-container {
   width: 200px;
 }
+.footer-top {
+    padding: 10px 0;
+}
+.footer-bottom {
+    margin-top: 30px;
+}
 
 /*----------AboutCards Estilo----------*/
-
 .CardAbt div {
 color: black;
 margin: 10px;
@@ -211,18 +215,15 @@ width: 500px;
 margin-left: 25px;
 margin-right: 25px;
 }
-
 .CardAbt img {
 flex-shrink: 0;
 border-radius: 8px; 
 float: left;
 object-fit: cover;
 }
-
 .APS {
 margin: 10px;
 }
-
 .CardAbt:hover {
     transform: translate(5px, 5px);
 }
@@ -231,4 +232,223 @@ section.row {
   align-items: center;
   display: flex;
   gap: 25px;
+}
+
+.row-cards {
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: center; 
+    margin-top: 20px;
+    margin-bottom: 30px; 
+    padding: 0 20px; 
+}
+
+.row-cards .card {
+    background-color: #e9f5ff; 
+    border: 1px solid #b3d9ff; 
+    border-radius: 8px; 
+    padding: 20px; 
+    flex: 1 1 300px; 
+    max-width: 350px; 
+    text-align: center; 
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.row-cards .card h3 {
+    color: #004080; 
+    margin-bottom: 10px; 
+    font-size: 1.4rem; 
+}
+
+.row-cards .card p {
+    font-size: 1rem; 
+    line-height: 1.5; 
+    color: #555; 
+}
+
+.row-cards .card h3::before {
+    content: '⚙️ '; 
+    margin-right: 8px; 
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #dddddd;
+    margin: 1cm 0;
+    width: 90%;
+}
+
+/* ---------- Acessibilidade ---------- */
+html {
+    scroll-behavior: smooth;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+[tabindex]:focus-visible {
+    outline: 3px solid #d4b974;
+    outline-offset: 2px;
+}
+
+/* ---------- Layout responsivo ---------- */
+@media screen and (max-width: 900px) {
+    .nav-bar {
+        flex-wrap: wrap;
+        padding: 10px 20px;
+    }
+    .header-right {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    .container {
+        max-width: 95%;
+        padding: 20px;
+    }
+    .row-cards .card {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+    section.row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .CardAbt div {
+        width: 100%;
+        max-width: 500px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 1rem;
+    }
+    .nav-bar {
+        padding: 8px 12px;
+    }
+    .logo-unip {
+        height: 30px;
+    }
+    .header-right a {
+        font-size: 14px;
+        padding: 8px;
+        display: block;
+        float: none;
+    }
+    .sidenav a {
+        font-size: 20px;
+        padding-left: 20px;
+    }
+}
+
+/* ---------- Imagens responsivas ---------- */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ---------- Tabelas em wrappers scrollaveis ---------- */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+/* ---------- Calculadora de Indicadores de Sustentabilidade Emergica ---------- */
+.calculadora {
+    margin-top: 20px;
+}
+.calculadora h2 {
+    margin-bottom: 15px;
+}
+.calc-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.calc-inputs {
+    flex: 1 1 320px;
+}
+.calc-field {
+    margin-bottom: 10px;
+}
+.calc-field label {
+    display: block;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 5px;
+}
+.calc-field input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b3d9ff;
+    border-radius: 6px;
+    background-color: #e9f5ff;
+    font-size: 1rem;
+}
+.calc-results {
+    flex: 1 1 320px;
+    background-color: #f0f8ff;
+    border: 1px solid #b3d9ff;
+    border-radius: 8px;
+    padding: 20px;
+}
+.calc-result-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 8px 0;
+    border-bottom: 1px solid #b3d9ff;
+}
+.calc-result-row:last-child {
+    border-bottom: none;
+}
+.calc-result-row .calc-label {
+    font-weight: bold;
+    color: #003366;
+}
+.calc-result-row .calc-value {
+    font-family: Consolas, Monaco, monospace;
+}
+.calc-result-row.total {
+    font-weight: bold;
+    font-size: 1.15rem;
+}
+.calc-classification {
+    margin-top: 12px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #e9f5ff;
+    font-weight: bold;
+    text-align: center;
+}
+.calc-classification.calc-ok {
+    background-color: #e2f4e8;
+    color: #1e6b34;
+}
+.calc-classification.calc-alert {
+    background-color: #fde8e4;
+    color: #a33b22;
+}
+.calc-classification.calc-na {
+    background-color: #eee;
+    color: #555;
+}
+.calc-presets {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.calc-preset {
+    padding: 10px 18px;
+    border: 1px solid #003366;
+    background-color: #003366;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+.calc-preset:hover {
+    background-color: #004080;
 }
