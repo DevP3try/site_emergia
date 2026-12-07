@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5_SEMANTIC-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="HTML5 Semantic">
   <img src="https://img.shields.io/badge/CSS3_RESPONSIVE-181512?style=for-the-badge&labelColor=181512&color=D67A4B" alt="CSS3 Responsive">
-  <img src="https://img.shields.io/badge_JAVASCRIPT_VANILLA-181512?style=for-the-badge&labelColor=181512&color=6BB37B" alt="JavaScript Vanilla">
   <img src="https://img.shields.io/badge/LICENSE_MIT-181512?style=for-the-badge&labelColor=181512&color=D67A4B" alt="License: MIT">
 </p>
 
